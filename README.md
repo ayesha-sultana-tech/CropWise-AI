@@ -149,6 +149,28 @@ Where agricultural expert validation is required.
 
 This transparency is central to the project's approach.
 
+
+## 📸 Application Preview
+
+### Homepage
+
+![CropWise AI Homepage](screenshots/homepage.png)
+
+### Farm Profile and District Selection
+
+![Farm Profile](screenshots/farm-profile.png)
+
+### NASA Climate Dashboard
+
+![Climate Dashboard](screenshots/climate-dashboard.png)
+
+### Crop Rotation Comparison
+
+![Crop Rotation Comparison](screenshots/crop-comparison.png)
+
+🌐 **[Explore the Live Application](https://crop-wise-ai-self.vercel.app)**
+
+
 🛰️ NASA Data Integration
 
 CropWise AI uses the NASA POWER (Prediction Of Worldwide Energy Resources) Daily API.
@@ -312,6 +334,18 @@ The climate summary API provides district-level seasonal climate information for
 
 For full request schemas, available endpoints, and response formats, refer to the backend's automatically generated FastAPI documentation at /docs when the backend is running.
 
+
+## 🌐 Live Deployment
+
+| Service | Platform | Link |
+|---|---|---|
+| Frontend | Vercel | [Live Application](https://crop-wise-ai-self.vercel.app) |
+| Backend | Render | [Backend API](https://cropwise-ai-uj2a.onrender.com) |
+| API Documentation | Swagger UI | [API Docs](https://cropwise-ai-uj2a.onrender.com/docs) |
+
+The application uses a deployed FastAPI backend to process climate indicators and crop rotation comparisons.
+
+
 🚀 Getting Started
 
 Prerequisites
@@ -472,7 +506,6 @@ Team member names and individual contributions can be added here before the fina
 - Integrated climate summaries and crop rotation comparison results.
 - Implemented data visualisation and user-facing explanations.
 - Supported frontend and backend integration.
-- Deployed the frontend using Vercel and the backend using Render.
 - Contributed to technical documentation and project presentation.
 
 This project was developed collaboratively as part of the 2026 NASA Space Apps Challenge.
