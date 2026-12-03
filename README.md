@@ -1,8 +1,25 @@
-🌱 CropWise AI
 
-Climate-Informed Agricultural Decision Support
+<div align="center">
 
-Smarter Crop Rotations. Stronger Farms. A More Resilient India.
+# 🌱 CropWise AI
+
+### Climate-Informed Agricultural Decision Support
+
+*Smarter Crop Rotations. Stronger Farms. A More Resilient India.*
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-16A34A?style=for-the-badge&logo=vercel)](https://crop-wise-ai-self.vercel.app)
+[![NASA Space Apps](https://img.shields.io/badge/NASA-Space_Apps_2026-0B3D91?style=for-the-badge&logo=nasa)](https://www.spaceappschallenge.org/)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![NASA POWER](https://img.shields.io/badge/Data-NASA_POWER-0B3D91?style=flat-square&logo=nasa)
+
+</div>
+
+---
 
 CropWise AI is a web-based agricultural decision-support platform that transforms NASA satellite-derived and meteorological climate datasets into accessible agricultural insights.
 
