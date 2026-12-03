@@ -203,27 +203,30 @@ NASA provides the environmental observations. CropWise AI performs the data proc
 
 NASA does not directly provide the crop rotation recommendations or provisional scores displayed by this application.
 
-🏗️ System Architecture
 
-             NASA POWER Daily API
-                      |
-                      v
-            Python Data Processing
-                      |
-                      v
-          Climate Indicators & Data
-                      |
-                      v
-             Backend REST APIs
-               /           \
-              v             v
-      Climate Summary   Rotation Comparison
-              \             /
-               v           v
-             React Frontend
-                      |
-                      v
-          CropWise AI Web Interface
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[NASA POWER Daily API] --> B[Python Data Processing]
+    B --> C[Climate Data Cache]
+    C --> D[FastAPI Backend - Render]
+    D --> E[Climate Summary API]
+    D --> F[Crop Rotation Decision Engine]
+    E --> G[React Frontend - Vercel]
+    F --> G
+    G --> H[Interactive Agricultural Dashboard]
+
+    style A fill:#0B3D91,color:#fff
+    style B fill:#166534,color:#fff
+    style C fill:#15803d,color:#fff
+    style D fill:#047857,color:#fff
+    style E fill:#0f766e,color:#fff
+    style F fill:#0f766e,color:#fff
+    style G fill:#1e40af,color:#fff
+    style H fill:#166534,color:#fff
+```
+
 
 Application Workflow
 
@@ -291,7 +294,7 @@ Git and GitHub
 
 Deployment
 
-Frontend and backend hosting to be confirmed
+Vercel (Frontend), Render (Backend)
 
 The current prototype uses file-based climate datasets and application data. A production database service has not been established as a project requirement.
 
@@ -458,6 +461,24 @@ CropWise AI was developed collaboratively for the 2026 NASA Space Apps Challenge
 The project combines frontend development, climate data processing, backend API development, crop rotation comparison logic, research, and project documentation.
 
 Team member names and individual contributions can be added here before the final submission.
+
+
+### My Contributions
+
+**Ayesha Sultana — Frontend Development, Integration & Documentation**
+
+- Developed the interactive React-based frontend.
+- Designed responsive agricultural dashboards and user interfaces.
+- Integrated climate summaries and crop rotation comparison results.
+- Implemented data visualisation and user-facing explanations.
+- Supported frontend and backend integration.
+- Deployed the frontend using Vercel and the backend using Render.
+- Contributed to technical documentation and project presentation.
+
+This project was developed collaboratively as part of the 2026 NASA Space Apps Challenge.
+
+[Original Team Repository](https://github.com/KhansaMd/CropWise-AI)
+
 
 📚 References and Resources
 
